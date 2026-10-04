@@ -1,0 +1,961 @@
+/* ================= RESET ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050505;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* ================= NAVBAR ================= */
+.text {
+    position: relative;
+    z-index: 2;
+
+    max-width: 600px;
+    margin-left: 5%;
+    background-size: cover;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(5, 5, 5, 0.92);
+    border-bottom: 1px solid rgba(255, 152, 0, 0.2);
+
+    backdrop-filter: blur(12px);
+}
+
+
+/* LOGO */
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: orange;
+}
+
+
+/* MENU */
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.menu a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: orange;
+}
+
+
+/* LOGIN */
+
+.login-btn {
+    background: orange;
+    color: black;
+    border: none;
+
+    padding: 10px 22px;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+
+/* ================= PROJECT MENU ================= */
+
+.project-menu {
+    position: relative;
+}
+
+.project-btn {
+    background: transparent;
+    border: none;
+
+    color: #ddd;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    padding: 8px;
+}
+
+.project-btn:hover {
+    color: orange;
+}
+
+.project-btn span {
+    color: orange;
+    margin-left: 4px;
+}
+
+
+/* DROPDOWN */
+
+.project-options {
+    display: none;
+
+    position: absolute;
+
+    top: 42px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    min-width: 180px;
+
+    padding: 8px;
+
+    background: #111;
+
+    border: 1px solid rgba(255, 152, 0, 0.6);
+
+    border-radius: 8px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.project-options.show {
+    display: block;
+}
+
+.project-options button {
+    width: 100%;
+
+    padding: 11px;
+
+    background: orange;
+    color: black;
+
+    border: none;
+    border-radius: 5px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.project-options button:hover {
+    background: #ffb52e;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 100vh;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    padding: 100px 8%;
+
+    background-image: url("project.image.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* DARK OVERLAY */
+
+.hero-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.92),
+            rgba(0, 0, 0, 0.60),
+            rgba(0, 0, 0, 0.20)
+        );
+}
+
+
+/* HERO CONTENT */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 650px;
+}
+
+.small-title {
+    color: orange;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 85px);
+
+    line-height: 1;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: orange;
+}
+
+.hero h2 {
+    font-size: clamp(24px, 3vw, 38px);
+
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: #ccc;
+
+    line-height: 1.8;
+
+    max-width: 560px;
+
+    font-size: 17px;
+}
+
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+
+    margin-top: 35px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: orange;
+    color: black;
+}
+
+.primary-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border: 1px solid orange;
+    color: orange;
+}
+
+.secondary-btn:hover {
+    background: orange;
+    color: black;
+}
+
+
+/* ================= COMMON SECTION ================= */
+
+section {
+    padding: 100px 8%;
+}
+
+.section-title {
+    text-align: center;
+
+    margin-bottom: 60px;
+}
+
+.section-title p {
+    color: orange;
+
+    font-size: 13px;
+
+    letter-spacing: 4px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+.section-title h2 {
+    font-size: 45px;
+}
+
+.section-title h2 span {
+    color: orange;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about {
+    background: #0c0c0c;
+}
+
+.about-container {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 60px;
+
+    align-items: center;
+}
+
+.about-text h3 {
+    font-size: 32px;
+
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #aaa;
+
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+}
+
+.about-text span {
+    color: orange;
+    font-weight: bold;
+}
+
+.about-text .primary-btn {
+    margin-top: 15px;
+}
+
+
+/* SKILLS */
+
+.skills {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 15px;
+}
+
+.skill-box {
+    background: #151515;
+
+    border: 1px solid #292929;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    border-color: orange;
+
+    transform: translateY(-5px);
+}
+
+.skill-box span {
+    color: orange;
+
+    font-size: 13px;
+}
+
+.skill-box h3 {
+    margin: 10px 0;
+}
+
+.skill-box p {
+    color: #888;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* ================= SERVICES ================= */
+
+.services {
+    background: #050505;
+}
+
+.services-container {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.service-card {
+    background: #101010;
+
+    padding: 35px;
+
+    border-radius: 10px;
+
+    border: 1px solid #252525;
+
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    border-color: orange;
+
+    transform: translateY(-8px);
+}
+
+.service-number {
+    color: orange;
+
+    font-size: 14px;
+
+    margin-bottom: 30px;
+}
+
+.service-card h3 {
+    font-size: 24px;
+
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #999;
+
+    line-height: 1.7;
+}
+
+
+/* ================= PROJECTS ================= */
+
+.projects {
+    background: #0c0c0c;
+}
+
+.project-container {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.project-card {
+    padding: 35px;
+
+    background: #151515;
+
+    border-radius: 10px;
+
+    border: 1px solid #282828;
+
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    border-color: orange;
+
+    transform: translateY(-7px);
+}
+
+.project-icon {
+    color: orange;
+
+    font-size: 14px;
+
+    margin-bottom: 30px;
+}
+
+.project-card h3 {
+    margin-bottom: 15px;
+
+    font-size: 23px;
+}
+
+.project-card p {
+    color: #999;
+
+    line-height: 1.7;
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact {
+    text-align: center;
+
+    background: #050505;
+}
+
+.contact-box {
+    max-width: 700px;
+
+    margin: auto;
+
+    padding: 55px 30px;
+
+    background: #111;
+
+    border: 1px solid #292929;
+
+    border-radius: 12px;
+}
+
+.contact-box h3 {
+    font-size: 30px;
+
+    margin-bottom: 15px;
+}
+
+.contact-box p {
+    color: #999;
+
+    margin-bottom: 30px;
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+    padding: 35px 20px;
+
+    text-align: center;
+
+    background: #080808;
+
+    border-top: 1px solid #222;
+}
+
+.footer h3 {
+    margin-bottom: 10px;
+}
+
+.footer span {
+    color: orange;
+}
+
+.footer p {
+    color: #666;
+
+    font-size: 13px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+
+    .menu {
+        gap: 15px;
+    }
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    .services-container,
+    .project-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .navbar {
+        height: auto;
+
+        padding: 18px;
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+    }
+
+    .menu {
+        order: 3;
+
+        width: 100%;
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+    }
+
+    .login-btn {
+        display: none;
+    }
+
+    .hero {
+        padding: 130px 7% 80px;
+
+        min-height: 100vh;
+
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .skills,
+    .services-container,
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 80px 6%;
+    }
+
+    .section-title h2 {
+        font-size: 35px;
+    }
+
+}
+
+/* ================= LOGIN MODAL ================= */
+
+.login-modal {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.82);
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    z-index: 2000;
+
+    backdrop-filter: blur(8px);
+}
+
+.login-modal.show {
+    display: flex;
+}
+
+.login-box {
+    position: relative;
+
+    width: 90%;
+    max-width: 420px;
+
+    padding: 40px 35px;
+
+    background: #111;
+
+    border: 1px solid rgba(255, 152, 0, 0.5);
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.7);
+
+    text-align: center;
+}
+
+
+/* CLOSE */
+
+.close-login {
+    position: absolute;
+
+    top: 12px;
+    right: 15px;
+
+    width: 35px;
+    height: 35px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #aaa;
+
+    font-size: 28px;
+
+    cursor: pointer;
+}
+
+.close-login:hover {
+    color: orange;
+}
+
+
+/* TEXT */
+
+.login-small {
+    color: orange;
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+.login-box h2 {
+    font-size: 30px;
+
+    margin-bottom: 12px;
+}
+
+.login-box h2 span {
+    color: orange;
+}
+
+.login-info {
+    color: #888;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+/* PHONE */
+
+.phone-input {
+    display: flex;
+
+    align-items: center;
+
+    background: #1c1c1c;
+
+    border: 1px solid #333;
+
+    border-radius: 7px;
+
+    overflow: hidden;
+
+    margin-bottom: 15px;
+}
+
+.phone-input span {
+    color: orange;
+
+    font-weight: bold;
+
+    padding-left: 15px;
+}
+
+.phone-input input {
+    width: 100%;
+
+    padding: 14px;
+
+    background: transparent;
+
+    border: none;
+
+    outline: none;
+
+    color: white;
+
+    font-size: 16px;
+}
+
+
+/* OTP */
+
+.otp-input {
+    width: 100%;
+
+    padding: 15px;
+
+    background: #1c1c1c;
+
+    border: 1px solid #333;
+
+    border-radius: 7px;
+
+    outline: none;
+
+    color: white;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    letter-spacing: 6px;
+
+    margin-bottom: 15px;
+}
+
+.phone-input:focus-within,
+.otp-input:focus {
+    border-color: orange;
+}
+
+
+/* BUTTON */
+
+.otp-btn {
+    width: 100%;
+
+    padding: 14px;
+
+    background: orange;
+
+    color: black;
+
+    border: none;
+
+    border-radius: 7px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.otp-btn:hover {
+    background: white;
+
+    transform: translateY(-2px);
+}
+
+
+/* BACK BUTTON */
+
+.back-btn {
+    margin-top: 15px;
+
+    background: transparent;
+
+    color: #aaa;
+
+    border: none;
+
+    cursor: pointer;
+}
+
+.back-btn:hover {
+    color: orange;
+}
+
+
+/* ERROR */
+
+.error {
+    color: #ff6b6b;
+
+    font-size: 13px;
+
+    margin-top: 12px;
+}
+
+
+/* HIDDEN */
+
+.hidden {
+    display: none;
+}
